@@ -1,0 +1,36 @@
+{
+ "language": "fr",
+ "lines": [
+  {
+   "start": 553.31,
+   "end": 561.02,
+   "original": "We choose to go to the moon and this decade and do the other things not because they are easy but because they are hard because that",
+   "dubbed": "Nous choisissons d'aller à la lune et cette décennie et de faire les autres choses non pas parce qu'elles sont faciles, mais parce qu'ils sont difficiles parce que ce",
+   "start_offset_s": 0.0,
+   "speed_factor": 1.0,
+   "terms_kept": [],
+   "flag": ""
+  },
+  {
+   "start": 562.53,
+   "end": 570.08,
+   "original": "goal will serve to organize and measure the best of our energies and skills because that challenge is one that we are willing to accept,",
+   "dubbed": "but servira à organiser et mesurer le meilleur de nos énergies et de nos compétences parce que ce défi est celui que nous sommes prêts à accepter,",
+   "start_offset_s": 0.0,
+   "speed_factor": 1.0,
+   "terms_kept": [],
+   "flag": ""
+  },
+  {
+   "start": 573.23,
+   "end": 578.84,
+   "original": "one we are unwilling to postpone and one we intend to win and the others too.",
+   "dubbed": "l'un que nous ne sommes pas disposés à reporter et l'autre que nous avons l'intention de gagner et les autres aussi.",
+   "start_offset_s": 0.0,
+   "speed_factor": 1.0,
+   "terms_kept": [],
+   "flag": ""
+  }
+ ],
+ "background": "original audio ducked to -20 dB under the dub (demo mode)"
+}
